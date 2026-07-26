@@ -38,7 +38,9 @@ function parseAiJson(text) {
 
   return JSON.parse(cleanedText);
 }
-
+app.get("/", (req, res) => {
+  res.send("AI Resume Analyzer Backend is Running 🚀");
+});
 app.post("/upload", upload.single("resume"), async (req, res) => {
   try {
     if (!req.file) {
