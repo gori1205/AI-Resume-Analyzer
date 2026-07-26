@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.theme-dark { background: #0f172a; color: #dbeafe; }
+.theme-dark nav, .theme-dark .bg-white { background-color: #172033 !important; }
+.theme-dark .bg-slate-50, .theme-dark .bg-slate-50\/40, .theme-dark .upload-zone { background-color: #0f172a !important; }
+.theme-dark .bg-blue-50 { background-color: #172554 !important; }
+.theme-dark .border-slate-200, .theme-dark .border-slate-300 { border-color: #334155 !important; }
+.theme-dark .text-slate-900 { color: #f8fafc !important; }
+.theme-dark .text-slate-800 { color: #e2e8f0 !important; }
+.theme-dark .text-slate-700 { color: #cbd5e1 !important; }
+.theme-dark .text-slate-600, .theme-dark .text-slate-500 { color: #94a3b8 !important; }
+.theme-dark pre, .theme-dark textarea { background-color: #0b1220 !important; color: #dbeafe !important; border-color: #334155 !important; }
+.theme-dark .theme-toggle { background: #172033; color: #cbd5e1; }
