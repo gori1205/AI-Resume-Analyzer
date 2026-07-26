@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { FaBriefcase, FaChartLine, FaCheckCircle, FaClipboardCheck, FaCloudUploadAlt, FaCopy, FaExclamationTriangle, FaFileAlt, FaGraduationCap, FaLightbulb, FaMoon, FaRobot, FaSearch, FaSpinner, FaSun, FaTimes, FaTrash, FaUpload } from "react-icons/fa";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.VITE_API_URL || "https://ai-resume-analyzer-hpuq.onrender.com";
 
 function App() {
   const fileInputRef = useRef(null);
